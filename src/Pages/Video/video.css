@@ -1,0 +1,323 @@
+.video {
+  background-color: black;
+  display: flex;
+  flex-wrap: wrap;
+  color: white;
+  padding: 56px 16px 16px 16px; /* Added top padding */
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+/* Main video + right suggestion section */
+.videoPostSection {
+  width: 100%;
+  max-width: 875px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Video player wrapper */
+.video_youtube {
+  width: 100%;
+}
+
+/* MAIN VIDEO PLAYER */
+.video_youtube_video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  object-fit: cover; /* Prevent vertical stretch */
+  background-color: black;
+  max-height: 80vh; /* Prevent full page stretch */
+}
+
+/* --- Video Details Section --- */
+.video_youtubeAbout {
+  display: flex;
+  flex-direction: column;
+  margin-top: 16px;
+  gap: 12px;
+}
+
+.video_uTubeTitle {
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+/* --- Channel & Info Section --- */
+.youtube_video_ProfileBlock {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.youtube_video_ProfileBlock_left {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.youtube_video_ProfileBlock_left_img {
+  width: 40px;
+  height: 40px;
+  cursor: pointer;
+}
+
+.youtube_video_ProfileBlock_left_image {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.youtubeVideo_subsView {
+  display: flex;
+  flex-direction: column;
+}
+
+.youtubePostProfileName {
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.youtubePostProfileSubs {
+  font-size: 14px;
+  color: #AAAAAA;
+}
+
+/* --- Subscribe Button --- */
+.subscribeBtnYoutube {
+  background-color: white;
+  color: black;
+  padding: 0px 16px;
+  border-radius: 18px;
+  height: 36px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.subscribeBtnYoutube:hover {
+  background-color: #e4e4e4;
+}
+
+/* --- Like/Dislike Block --- */
+.youtube_video_likeBlock {
+  display: flex;
+  gap: 10px;
+  background-color: #ffffff1a;
+  align-items: center;
+  padding: 8px 14px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+.youtube_video_likeBlock_Like {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.youtube_video_likeBlock_NoOfLikes {
+  font-weight: 500;
+}
+
+.youtubeVideoDivider {
+  height: 20px;
+  border-left: 1px solid #777;
+}
+
+/* --- About/Description --- */
+.youtube_video_About {
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff1a;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 500;
+  font-size: 14px;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* --- Comments --- */
+.youtubeCommentSection {
+  display: flex;
+  flex-direction: column;
+  margin-top: 20px;
+}
+
+.youtubeCommentSectionTitle {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.youtubeSelfComment {
+  display: flex;
+  margin-top: 10px;
+  gap: 10px;
+}
+
+.video_youtubeSelfCommentProfile {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.addAComment {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.addAcommentInput {
+  width: 100%;
+  background-color: black;
+  color: white;
+  height: 35px;
+  border: none;
+  font-size: 16px;
+  border-bottom: 1px solid gray;
+}
+
+.addAcommentInput:focus {
+  outline: none;
+}
+
+.addAcommentInput::placeholder {
+  font-size: 16px;
+  color: #999;
+}
+
+.cancelSubmitComment {
+  display: flex;
+  justify-content: flex-end;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.cancelComment {
+  padding: 8px 16px;
+  border-radius: 18px;
+  border: 1px solid white;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.cancelComment:hover {
+  background-color: white;
+  color: black;
+}
+
+.youtubeOthersComments {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.others_commentSection {
+  display: flex;
+  flex-direction: column;
+  padding: 10px 0;
+}
+
+.others_commentSectionHeader {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.channelName_comment {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.commentTimingOthers {
+  font-size: 12px;
+  color: #AAAAAA;
+}
+
+.otherCommentSectionComment {
+  margin-top: 5px;
+  font-size: 14px;
+}
+
+/* --- Suggestions --- */
+.videoSuggestions {
+  width: 100%;
+  max-width: 406px;
+  padding: 20px 15px;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.videoSuggestionsBlock {
+  display: flex;
+  gap: 15px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+  border-radius: 10px;
+  padding: 5px;
+}
+
+.videoSuggestionsBlock:hover {
+  background-color: #ffffff10;
+}
+
+.video_suggetion_thumbnail {
+  width: 168px;
+  height: 94px;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.video_suggetion_thumbnail_img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video_suggetions_About {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.video_suggetions_About_title {
+  font-size: 15px;
+  font-weight: 500;
+  margin-bottom: 3px;
+}
+
+.video_suggetions_About_Profile {
+  color: #ffffff9c;
+  font-size: 12px;
+}
+
+/* --- Responsive Fixes --- */
+@media (max-width: 768px) {
+  .video {
+    flex-direction: column;
+    padding: 20px 10px;
+  }
+
+  .videoPostSection, .videoSuggestions {
+    max-width: 100%;
+  }
+
+  .videoSuggestions {
+    padding-top: 30px;
+  }
+
+  .video_suggetion_thumbnail {
+    width: 120px;
+    height: 68px;
+  }
+}
